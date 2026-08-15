@@ -178,6 +178,18 @@ View `gml_GlobalScript_scr_spellinfo` to compare
 - Spell Usability
     - Known as `usable`, this variable's use is currently unknown, it is most likely a remnant of `scr_iteminfo`.
 
+#### Example Usage
+```js
+  case 69:
+    spellname = "ZenCluster";
+    spellnameb = "Zen Cluster";
+    spelldesc = "Creates Zen across the battlefield";
+    spelldescb = "Slows down opponents and heals allies";
+    spelltarget = 0;
+    cost = 150;
+    spellusable = true;
+    break;
+```
 ## Related Variables
 
 ### global.spell
