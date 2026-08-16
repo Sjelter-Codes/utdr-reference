@@ -29,8 +29,8 @@
       <td></td>
       <td></td>
       <td>[EMPTY]</td>
-      <td>None</td>
-      <td>-1 ( actual TP amount -0.4%) <br></td>
+      <td>[EMPTY]</td>
+      <td>-1 (actual TP amount -0.4%) <br></td>
       <td>0 - No decision given</td>
     </tr>
     <tr>
@@ -39,7 +39,7 @@
       <td>RudeSword</td>
       <td>Deals moderate Rude-elemental damage to#one foe. Depends on Attack &amp; Magic.</td>
       <td>Rude#damage</td>
-      <td>125 ( actual TP amount 50.0%) <br></td>
+      <td>125 (actual TP amount 50.0%) <br></td>
       <td>2 - Selects an opponent</td>
     </tr>
     <tr>
@@ -48,7 +48,7 @@
       <td>Heal Prayer</td>
       <td>Heavenly light restores a little HP to#one party member. Depends on Magic.</td>
       <td>Heal#ally</td>
-      <td>80 ( actual TP amount 32.0%) <br></td>
+      <td>80 (actual TP amount 32.0%) <br></td>
       <td>1 - Selects an ally</td>
     </tr>
     <tr>
@@ -57,7 +57,7 @@
       <td>Pacify</td>
       <td>SPARE a tired enemy by putting them to sleep.</td>
       <td>Spare#TIRED foe</td>
-      <td>40 ( actual TP amount 16.0%) <br> If Ralsei has the item with the ID 32 Pacify will cost 0 TP</td>
+      <td>40 (actual TP amount 16.0%) <br> If Ralsei has the item with the ID 32 Pacify will cost 0 TP</td>
       <td>2 - Selects an opponent</td>
     </tr>
     <tr>
@@ -66,7 +66,7 @@
       <td>Rude Buster</td>
       <td>Deals moderate Rude-elemental damage to#one foe. Depends on Attack &amp; Magic.</td>
       <td>Rude#damage</td>
-      <td>125 ( actual TP amount 50.0%) <br> If Susie has the item with the ID 7 Rude Buster will cost 40 TP</td>
+      <td>125 (actual TP amount 50.0%) <br> If Susie has the item with the ID 7 Rude Buster will cost 40 TP</td>
       <td>2 - Selects an opponent</td>
     </tr>
     <tr>
@@ -75,7 +75,7 @@
       <td>Red Buster</td>
       <td></td>
       <td>Red#damage</td>
-      <td>0 ( actual TP amount 0.0%) <br></td>
+      <td>0 (actual TP amount 0.0%) <br></td>
       <td>2 - Selects an opponent</td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@
       <td>Dual Heal</td>
       <td></td>
       <td>Heal All#30 HP</td>
-      <td>0 ( actual TP amount 0.0%) <br></td>
+      <td>0 (actual TP amount 0.0%) <br></td>
       <td>0 - No decision given</td>
     </tr>
     <tr>
@@ -93,7 +93,7 @@
       <td>ACT</td>
       <td>It's not magic, is it?#No, not something like this.</td>
       <td>Use#action</td>
-      <td>0 ( actual TP amount 0.0%) <br></td>
+      <td>0 (actual TP amount 0.0%) <br></td>
       <td>0 - No decision given</td>
     </tr>
     <tr>
@@ -102,7 +102,7 @@
       <td>Sleep Mist</td>
       <td>A cold mist sweeps through,#sparing all TIRED enemies.</td>
       <td>Spare#TIRED foes</td>
-      <td>80 ( actual TP amount 32.0%) <br></td>
+      <td>80 (actual TP amount 32.0%) <br></td>
       <td>0 - No decision given</td>
     </tr>
     <tr>
@@ -111,7 +111,7 @@
       <td>IceShock</td>
       <td>Deals magical ICE damage to#one enemy.</td>
       <td>Damage#w/ ICE</td>
-      <td>40 ( actual TP amount 16.0%) <br> If Noelle has the item with the ID 13 IceShock will cost 50% less TP</td>
+      <td>40 (actual TP amount 16.0%) <br> If Noelle has the item with the ID 13 IceShock will cost 50% less TP</td>
       <td>2 - Selects an opponent</td>
     </tr>
     <tr>
@@ -120,7 +120,7 @@
       <td>SnowGrave</td>
       <td>Deals the fatal damage to#all of the enemies.</td>
       <td>Fatal</td>
-      <td>250 ( actual TP amount 100.0%) <br> If Noelle has the item with the ID 13 SnowGrave will cost 50% less TP</td>
+      <td>250 (actual TP amount 100.0%) <br> If Noelle has the item with the ID 13 SnowGrave will cost 50% less TP</td>
       <td>0 - No decision given</td>
     </tr>
     <tr>
@@ -138,7 +138,16 @@
       <td>ReviveSong</td>
       <td>Revives a DOWNed ally and heals them.#Otherwise, heals a lot of HP.</td>
       <td>Revive#ally</td>
-      <td>212 ( actual TP amount 84.80000000000001%) <br></td>
+      <td>212 (actual TP amount 84.80000000000001%) <br></td>
+      <td>1 - Selects an ally</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Scythemare</td>
+      <td>Scythemare</td>
+      <td>Inflicts all enemies with bad dreams.#All TIRED enemies will be SPAREd</td>
+      <td>Spare all#TIRED foes</td>
+      <td>100 (actual TP amount 40.0%) <br></td>
       <td>1 - Selects an ally</td>
     </tr>
   </tbody>
@@ -148,7 +157,7 @@
 Spells are casted either during battle or in the Power menu (This goes nearly completly unusued however because TP gets turned into extra dark dollars after pretty much every battle.) 
 
 > [!NOTE]
-> While the word "spells" may imply that this code is only used for spells you can cast this also applies to items in scr_spell. Pretty much everywhere else though this doesn't apply.
+> While the word "spells" may imply that this code is only used for spells you can cast this also applies to items and funny enough sparing (case 100) in scr_spell. Pretty much everywhere else though this doesn't apply.
 
 ## Spell Structure
 
