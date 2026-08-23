@@ -39,9 +39,10 @@ On top of that this script only runs if `is_english()` is false.
 
 ---
 
-Instead of trying to use `scr_84_get_lang_string()`, try using `msgsetloc()` as shown below:
+Instead of trying to use `scr_84_get_lang_string()`, try using `msgsetloc()` & `stringsetloc()` as shown below:
 
 ```js
+// msgsetloc modification
 function msgsetloc(arg0, arg1, arg2)
 {
     var msg_index = arg0;
@@ -50,7 +51,20 @@ function msgsetloc(arg0, arg1, arg2)
     
     if (!is_english())
         str = scr_84_get_lang_string(localized_string_id);
-    
+
+    // do stuff with `str`
     msgset(msg_index, str);
+}
+
+// stringsetloc modification
+function stringsetloc(arg0, arg1)
+{
+    var str = arg0;
+    if (!is_english())
+    {
+        str = scr_84_get_lang_string(arg1);
+    }
+    // do stuff with `str`
+    return stringset(str);
 }
 ```
